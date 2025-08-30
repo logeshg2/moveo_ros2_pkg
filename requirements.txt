@@ -1,0 +1,8 @@
+numpy==1.26.0
+roboticstoolbox-python
+spatialmath-python==1.1.5
+spatialgeometry>=1.0.0
+
+
+## additional
+# 1. ros2 - humble
